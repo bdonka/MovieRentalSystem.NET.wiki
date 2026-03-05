@@ -29,7 +29,7 @@ Closing issues without meeting any of these conditions is **not allowed**.
 
 When encountering a problem during implementation, the student must follow the escalation process below.
 
-### Step 1 — Use LLM Assistance
+### 1. Use LLM Assistance
 
 The student should first attempt to solve the problem using a Large Language Model (LLM), such as:
 
@@ -40,7 +40,7 @@ The student should first attempt to solve the problem using a Large Language Mod
 
 The goal is to quickly explore explanations, debugging strategies, or implementation ideas.
 
-### Step 2 — Perform Independent Research
+### 2. Perform Independent Research
 
 If the problem cannot be solved using LLM assistance, the student should perform independent research, including:
 
@@ -51,7 +51,7 @@ If the problem cannot be solved using LLM assistance, the student should perform
 
 This step ensures the student develops the ability to **find reliable technical information independently**.
 
-### Step 3 — Create a Sub-Issue
+### 3. Create a Sub-Issue
 
 If the problem or question remains unresolved after the previous steps, a **sub-issue must be created**.
 
