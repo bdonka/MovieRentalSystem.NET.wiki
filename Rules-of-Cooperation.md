@@ -1,6 +1,6 @@
 # Rules of Cooperation
 
-This document defines the rules for collaboration during the mentoring project.  
+This page defines the rules for collaboration during the mentoring project.  
 The goal is to maintain clear communication, encourage independent problem-solving, and keep all relevant knowledge documented inside the repository.
 
 ## 1. Issue Closure Policy
