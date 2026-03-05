@@ -23,7 +23,7 @@ If the issue does not require code changes, it must contain a **written explanat
 - why the issue is considered resolved
 - any important conclusions or decisions
 
-Closing issues without documentation is **not allowed**.
+Closing issues without meeting any of these conditions is **not allowed**.
 
 ## 2. Problem-Solving Workflow
 
