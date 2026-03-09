@@ -66,7 +66,7 @@ Description:
 Allows administrators to view, manage, or restrict user accounts within the system.
 
 Actors:
--Administrator
+- Administrator
 
 
 ### Update Movie Availability
