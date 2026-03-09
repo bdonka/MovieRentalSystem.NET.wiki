@@ -89,9 +89,7 @@ Table rental {
   id integer [pk]
   user_id integer 
   movie_copy_id integer
-  rental_date timestam
-<img width="1037" height="650" alt="Untitled" src="https://github.com/user-attachments/assets/08b44297-0eb8-4e86-9851-604efb0f58b1" />
-p
+  rental_date timestamp
   due_date timestamp
   return_date timestamp
   total_price decimal
@@ -138,3 +136,5 @@ Records rental(id, user_id, movie_copy_id, rental_date, due_date, return_date, t
   0, 2, 1, '2026-03-01', '2026-03-08', NULL, 5.99
   1, 3, 0, '2026-03-05', '2026-03-12', NULL, 5.99
 }`
+
+<img width="1037" height="650" alt="Untitled" src="https://github.com/user-attachments/assets/08b44297-0eb8-4e86-9851-604efb0f58b1" />
