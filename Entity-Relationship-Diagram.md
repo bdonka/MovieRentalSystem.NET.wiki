@@ -57,7 +57,8 @@ Each copy has a unique barcode used for tracking and scanning in the store.
 
 
 
-```Table user {
+```
+Table user {
   id integer [pk]
   name varchar
   email varchar
@@ -150,6 +151,7 @@ Records moviephysicalcopy(id, movie_id, barcode, status) {
 Records rental(id, user_id, movie_physical_copy_id, rental_date, due_date, return_date, total_price) {
   0, 2, 1, '2026-03-01', '2026-03-08', NULL, 5.99
   1, 3, 0, '2026-03-05', '2026-03-12', NULL, 5.99
-}```
+}
+```
 
 <img width="1342" height="756" alt="Untitled" src="https://github.com/user-attachments/assets/f72ef5c3-bc4f-4490-855f-c12c74894c0f" />
