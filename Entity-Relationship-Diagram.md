@@ -55,7 +55,7 @@
 
 
 
-`Table user {
+```Table user {
   id integer [pk]
   name varchar
   email varchar
@@ -135,6 +135,6 @@ Records moviecopy(id, movie_id, copy_number, status) {
 Records rental(id, user_id, movie_copy_id, rental_date, due_date, return_date, total_price) {
   0, 2, 1, '2026-03-01', '2026-03-08', NULL, 5.99
   1, 3, 0, '2026-03-05', '2026-03-12', NULL, 5.99
-}`
+}```
 
 <img width="1037" height="650" alt="Untitled" src="https://github.com/user-attachments/assets/08b44297-0eb8-4e86-9851-604efb0f58b1" />
