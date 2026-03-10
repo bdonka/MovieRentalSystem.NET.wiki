@@ -85,7 +85,7 @@ Actors:
 ### Handle Rental Issues
 
 Description:
-Allows staff to assist customers with rental-related problems such as incorrect returns or rental disputes.
+Allows staff members to assist customers with problems related to rentals, such as incorrect returns, damaged copies, or billing issues. Communication with customers is handled outside the system (e.g., via email), while staff can review rental records and update the rental or movie copy status if needed.
 
 Actors:
 - Worker
