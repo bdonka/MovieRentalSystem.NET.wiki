@@ -26,6 +26,7 @@ Allows customers to rent a movie from the catalog if it is available.
 Actors:
 - Registered Customer
 - Worker
+- Administrator
 
 
 
@@ -37,6 +38,7 @@ Allows rented movies to be returned and marked as available again in the system.
 Actors:
 - Registered Customer
 - Worker
+- Administrator
 
 
 ### View Rental History
@@ -56,6 +58,7 @@ Description:
 Allows authorized staff to add new movies, update movie information, or remove movies from the catalog.
 
 Actors:
+- Worker
 - Administrator
 
 
