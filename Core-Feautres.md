@@ -90,3 +90,13 @@ Allows staff members to assist customers with problems related to rentals, such 
 Actors:
 - Worker
 - Administrator
+
+
+### Manage Movie Copies
+
+Description:
+Allows staff to manage individual physical copies of movies. Each copy has a unique identifier that can be used for tracking, such as a generated code or barcode placed on the physical copy.
+
+Actors:
+- Worker
+- Administrator
